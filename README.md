@@ -12,10 +12,22 @@ These settings above are managed through `mise`.
 
 ## options
 
-| environment | packages / tools |
+| environment | packages / tools / settings |
 | --- | --- |
 | Apple Silicon Mac | `chrome`, `docker`, `git`, `go`, `macos`, `macos.*`, `node`, `nordvpn`, `obsidian`, `opencode`, `vscode` |
-| GitHub Codespaces / Linux Server | `git`, `go`, `node`, `opencode` |
+| GitHub Codespaces | `git`, `go`, `node`, `opencode` |
+
+## profiles
+
+Available packaged profiles are listed in `./profiles`.
+
+| profile | usage |
+| --- | --- |
+| `personal` | Apple Silicon Mac for my personal use |
+| `work` | Apple Silicon Mac for my work |
+| `codespaces` | GitHub Codespaces |
+
+When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
 
 ## setup
 
@@ -30,7 +42,6 @@ These settings above are managed through `mise`.
     ```
 3. bootstrap
     ```
-    # profile: personal | work | codespaces
     $ sh ./dotfiles/scripts/setup ${profile}
     ```
 4. set env vars to use AI Agent via WebAPI
