@@ -4,6 +4,7 @@ env = [
     "node",
     "chrome",
     "vscode",
+    "slack",
     "docker",
     "obsidian",
     "nordvpn",
