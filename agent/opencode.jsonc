@@ -1,9 +1,19 @@
 {
     "$schema": "https://opencode.ai/config.json",
     "providers": {
+        "anthropic": {
+            "settings": {
+                "apiKey": "{env:ANTHROPIC_API_KEY}",
+            }
+        },
         "google": {
             "settings": {
                 "apiKey": "{env:GEMINI_API_KEY}",
+            }
+        },
+        "openai": {
+            "settings": {
+                "apiKey": "{env:OPENAI_API_KEY}",
             }
         },
     },
