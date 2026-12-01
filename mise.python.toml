@@ -1,0 +1,2 @@
+[dotfiles]
+"~/.config/mise/conf.d/python.toml" = "mise/python.toml"
