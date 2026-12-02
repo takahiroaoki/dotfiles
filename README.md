@@ -54,7 +54,7 @@ When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
 
 ## maintenance
 
-## Security
+### Security
 
 ```
 # Check known vulnerabilities
