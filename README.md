@@ -54,6 +54,16 @@ When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
 
 ## maintenance
 
+### Security
+
+```
+# Check known vulnerabilities
+$ mise audit
+
+# Upgrade tools with known vulnerabilities
+$ mise upgrade --vulnerable
+```
+
 ### VSCode
 
 ```
