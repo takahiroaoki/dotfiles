@@ -1,0 +1,14 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "agents": {
+        "executor": {
+            "permissions": [
+                {
+                    "action": "edit",
+                    "resource": "agent/*",
+                    "effect": "allow"
+                }
+            ]
+        }
+    }
+}
