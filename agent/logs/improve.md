@@ -1,6 +1,6 @@
 # improve
 
-#### [`chief` の Web 調査権限を閉じ `researcher` 委譲を強制]（対象: `agent/agents/opencode/chief.frontmatter.md`）
+#### [`chief` の Web 調査権限を閉じ `researcher` 委譲を強制]（対象: `agent/agents/opencode/chief.frontmatter.yml`）
 
 - **適用日**: 2026-11-25
 - **適用時ベース断面**: `52a691ba15412e0f74d933d04cd01bf12045d561`
@@ -8,8 +8,8 @@
 - **行数変化**: +2行/-2行
 
 ```diff
---- a/agent/agents/opencode/chief.frontmatter.md
-+++ b/agent/agents/opencode/chief.frontmatter.md
+--- a/agent/agents/opencode/chief.frontmatter.yml
++++ b/agent/agents/opencode/chief.frontmatter.yml
 @@ -32,9 +32,9 @@
      effect: allow
    - action: webfetch
