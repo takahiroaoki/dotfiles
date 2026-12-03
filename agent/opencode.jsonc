@@ -25,21 +25,6 @@
             "effect": "allow"
         },
         {
-            "action": "read",
-            "resource": "*.env",
-            "effect": "ask"
-        },
-        {
-            "action": "read",
-            "resource": "*.env.*",
-            "effect": "ask"
-        },
-        {
-            "action": "read",
-            "resource": "*.env.example",
-            "effect": "allow"
-        },
-        {
             "action": "glob",
             "resource": "*",
             "effect": "allow"
@@ -106,14 +91,14 @@
         },
         {
             "action": "external_directory",
-            "resource": "~/dotfiles/agent/*",
+            "resource": "~/dotfiles/*",
             "effect": "allow"
         },
         {
             "action": "execute",
             "resource": "*",
             "effect": "deny"
-        }
+        },
     ],
     "watcher": {
         "ignore": [
