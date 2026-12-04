@@ -10,14 +10,19 @@ This project includes the following procedures.
 
 These settings above are managed through `mise`.
 
-## options
+## Prerequisites
+
+- This repository must be cloned as `~/dotfiles` because of `./agent` settings.
+- Other repositories must be cloned in `~/workspace` because of `./agent` settings.
+
+## Options
 
 | environment | packages / tools / settings |
 | --- | --- |
 | Apple Silicon Mac | `chrome`, `docker`, `git`, `go`, `macos`, `macos.*`, `node`, `nordvpn`, `obsidian`, `opencode`, `python`, `vscode` |
 | GitHub Codespaces | `git`, `go`, `node`, `opencode`, `python` |
 
-## profiles
+## Profiles
 
 Available packaged profiles are listed in `./profiles`.
 
@@ -29,7 +34,7 @@ Available packaged profiles are listed in `./profiles`.
 
 When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
 
-## setup
+## Setup
 
 1. install git, curl if not installed yet
     ```
@@ -52,7 +57,7 @@ When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
     $ echo 'export OPENAI_API_KEY=YOUR_API_KEY' >> ~/.zshrc
     ```
 
-## maintenance
+## Maintenance
 
 ### Security
 
