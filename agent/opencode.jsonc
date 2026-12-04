@@ -91,6 +91,11 @@
         },
         {
             "action": "external_directory",
+            "resource": "~/workspace/*",
+            "effect": "allow"
+        },
+        {
+            "action": "external_directory",
             "resource": "~/dotfiles/*",
             "effect": "allow"
         },
