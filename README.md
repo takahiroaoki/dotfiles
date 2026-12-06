@@ -28,8 +28,8 @@ Available packaged profiles are listed in `./profiles`.
 
 | profile | usage |
 | --- | --- |
-| `personal` | Apple Silicon Mac for my personal use |
-| `work` | Apple Silicon Mac for my work |
+| `mac_personal` | Apple Silicon Mac for my personal use |
+| `mac_work` | Apple Silicon Mac for my work |
 | `codespaces` | GitHub Codespaces |
 
 When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
