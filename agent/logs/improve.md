@@ -87,7 +87,7 @@
  ### 懸念点・前提条件
 ```
 
-#### [スキル作成時のローカル構成依存の分離を設計・レビュー基準へ追加]（対象: `agent/skills/creating-skill/SKILL.md`）
+#### [スキル作成時のローカル構成依存の分離を設計・レビュー基準へ追加]（対象: `agent/skills/creating-skills/SKILL.md`）
 
 - **適用日**: 2026-11-26
 - **適用時ベース断面**: `35c7b802be89d4409b1ec19b68947e20ff61671c`
@@ -95,8 +95,8 @@
 - **行数変化**: +3行/-3行
 
 ```diff
---- a/agent/skills/creating-skill/SKILL.md
-+++ b/agent/skills/creating-skill/SKILL.md
+--- a/agent/skills/creating-skills/SKILL.md
++++ b/agent/skills/creating-skills/SKILL.md
 @@ -38,7 +38,7 @@
  - [ ] 柔軟な判断は Why と原則を示し、実装を過度に固定しない。
  - [ ] 選択肢を羅列せず、デフォルト方針と例外条件を示す。
