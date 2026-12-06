@@ -1,5 +1,5 @@
 ---
-name: creating-skill
+name: creating-skills
 description: 新しい Agent Skill を、実経験に基づくスコープ設計から仕様化・検証・改善まで一貫して作成するときに使用する。単発のプロンプト回答、AGENTS.md の編集、agents/ 定義や commands/ のみの編集には使用しない。
 ---
 
@@ -52,7 +52,7 @@ Agent Skills 標準と OpenCode V2 の双方で移植可能なスキルを、実
 
 ### Phase 4: 機械検証とトリガー点検
 
-- [ ] `sh <creating-skill-dir>/scripts/validate_skill.sh <target-skill-dir>` を実行する。
+- [ ] `sh <creating-skills-dir>/scripts/validate_skill.sh <target-skill-dir>` を実行する。
 - [ ] エラーが0件になるまで、修正と再検証のループを行う。
 - [ ] 行数、frontmatter、ID、description、参照ファイルを確認する。
 - [ ] should-trigger を3〜5件提示する（明示／非明示、表現ゆれ、詳細度を混ぜる）。
