@@ -4,6 +4,7 @@ env = [
     "java",
     "node",
     "python",
+    "rust",
     "chrome",
     "vscode",
     "slack",
