@@ -19,8 +19,8 @@ These settings above are managed through `mise`.
 
 | environment | packages / tools / settings |
 | --- | --- |
-| Apple Silicon Mac | `chrome`, `docker`, `git`, `go`, `macos`, `macos.*`, `node`, `nordvpn`, `obsidian`, `opencode`, `python`, `vscode` |
-| GitHub Codespaces | `git`, `go`, `node`, `opencode`, `python` |
+| Apple Silicon Mac | `chrome`, `docker`, `git`, `go`, `java`, `macos`, `macos.*`, `node`, `nordvpn`, `obsidian`, `opencode`, `python`, `slack`, `vscode` |
+| GitHub Codespaces | `git`, `go`, `java`, `node`, `opencode`, `python` |
 
 ## Profiles
 

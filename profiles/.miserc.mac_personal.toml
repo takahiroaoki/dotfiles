@@ -1,6 +1,7 @@
 env = [
     "git",
     "go",
+    "java",
     "node",
     "python",
     "chrome",
