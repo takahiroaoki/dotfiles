@@ -1,0 +1,2 @@
+[dotfiles]
+"~/.config/mise/conf.d/java.toml" = "mise/java.toml"
