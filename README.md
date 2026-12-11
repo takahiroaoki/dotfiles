@@ -20,17 +20,19 @@ These settings above are managed through `mise`.
 | environment       | packages / tools / settings                                                                                                                         |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Apple Silicon Mac | `chrome`, `docker`, `git`, `go`, `java`, `lima`, `macos`, `macos.*`, `node`, `nordvpn`, `obsidian`, `opencode`, `python`, `rust`, `slack`, `vscode` |
+| Ubuntu VM         | `docker`, `git`, `go`, `java`, `lima`, `node`, `opencode`, `python`, `rust`                                                                         |
 | GitHub Codespaces | `git`, `go`, `java`, `node`, `opencode`, `python`, `rust`                                                                                           |
 
 ## Profiles
 
 Available packaged profiles are listed in `./profiles`.
 
-| profile        | usage                                 |
-| -------------- | ------------------------------------- |
-| `mac_personal` | Apple Silicon Mac for my personal use |
-| `mac_work`     | Apple Silicon Mac for my work         |
-| `codespaces`   | GitHub Codespaces                     |
+| profile           | usage                                 |
+| ----------------- | ------------------------------------- |
+| `mac_personal`    | Apple Silicon Mac for my personal use |
+| `mac_work`        | Apple Silicon Mac for my work         |
+| `agent_workspace` | Ubuntu VM for agent                   |
+| `codespaces`      | GitHub Codespaces                     |
 
 When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
 

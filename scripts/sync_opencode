@@ -27,5 +27,3 @@ done
 rm -rf "$dist"
 mv "$tmp_dist" "$dist"
 trap - EXIT HUP INT TERM
-
-opencode reload
