@@ -5,7 +5,6 @@ apps = [
     "/System/Applications/Apps.app",
     "/Applications/Google Chrome.app",
     "/Applications/Visual Studio Code.app",
-    "/Applications/Docker.app",
     "/Applications/Obsidian.app",
     "/Applications/Slack.app",
     "/Applications/NordVPN.app",

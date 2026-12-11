@@ -1,2 +1,3 @@
-[bootstrap.packages]
-"brew-cask:docker" = "latest"
+[dotfiles]
+"~/.config/mise/conf.d/docker.toml" = "mise/docker.toml"
+"~/.colima/default/colima.yaml" = "~/dotfiles/docker/colima.yaml"
