@@ -10,7 +10,7 @@
 - `opencode.jsonc`: opencodeの設定ファイル
 - `AGENTS.md`: 全エージェントの役割定義
 - `agents/*.body.md`: 各エージェントの役割定義
-- `agents/*/*.frontmatter.yml`: 各エージェントのメタデータ
+- `agents/*/*.frontmatter.yaml`: 各エージェントのメタデータ
 - `commands/*.md`: 頻繁に利用するプロンプト
 - `skills/*.md`: エージェントのスキル
 - `logs/frictions/*.md`: 未処理の摩擦ログ群（セッション単位。未記録時は存在しない）
@@ -18,8 +18,8 @@
 
 ※ 注意事項
 
-`agents/*/dist/*.md`ファイルは、 `agents/*.body.md` と `agents/*/*.frontmatter.yml` を連結して生成されたビルドファイルです。
-改善の際には生成物を直接編集せず、 `agents/*.body.md` と `agents/*/*.frontmatter.yml` を改修するようにしてください。
+`agents/*/dist/*.md`ファイルは、 `agents/*.body.md` と `agents/*/*.frontmatter.yaml` を連結して生成されたビルドファイルです。
+改善の際には生成物を直接編集せず、 `agents/*.body.md` と `agents/*/*.frontmatter.yaml` を改修するようにしてください。
 
 ## 業務フロー
 
