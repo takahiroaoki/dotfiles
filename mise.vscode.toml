@@ -7,7 +7,7 @@
 
 [hooks]
 postinstall = [
-    "~/.local/bin/mise run istl_exts"
+  "~/.local/bin/mise run istl_exts"
 ]
 
 [tasks.istl_exts]
@@ -21,6 +21,6 @@ run = "code --list-extensions --show-versions > vscode/extensions.txt"
 [tasks.upd_exts]
 description = "Update VSCode extensions and list them into the managed file"
 run = [
-    "code --update-extensions",
-    { task = "lst_exts" },
+  "code --update-extensions",
+  { task = "lst_exts" },
 ]
