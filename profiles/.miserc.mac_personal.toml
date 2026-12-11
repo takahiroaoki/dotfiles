@@ -1,5 +1,7 @@
 env = [
   "git",
+  "lima",
+  "docker",
   "go",
   "java",
   "node",
@@ -8,7 +10,6 @@ env = [
   "chrome",
   "vscode",
   "slack",
-  "docker",
   "obsidian",
   "nordvpn",
   "opencode",

@@ -1,0 +1,22 @@
+base:
+  - template:_images/ubuntu-26.04
+
+cpus: 4
+memory: "8GiB"
+disk: "50GiB"
+
+user:
+  name: "agent"
+  home: "/home/agent"
+  shell: "/bin/bash"
+
+mounts:
+  - location: "~/workspace"
+    mountPoint: "/home/agent/workspace"
+    writable: true
+  - location: "~/refs"
+    mountPoint: "/home/agent/refs"
+    writable: false
+
+portForwards:
+  - ignore: true
