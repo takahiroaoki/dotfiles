@@ -1,10 +1,10 @@
 env = [
-    "git",
-    "go",
-    "node",
-    "python",
-    "chrome",
-    "vscode",
-    "macos",
-    "macos.work",
+  "git",
+  "go",
+  "node",
+  "python",
+  "chrome",
+  "vscode",
+  "macos",
+  "macos.work",
 ]

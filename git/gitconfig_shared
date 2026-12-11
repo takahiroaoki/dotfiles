@@ -1,4 +1,4 @@
 [push]
-    autoSetupRemote = true
+  autoSetupRemote = true
 [branch]
-    autoSetupMerge = simple
+  autoSetupMerge = simple
