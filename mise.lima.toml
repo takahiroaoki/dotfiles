@@ -1,3 +1,10 @@
 [dotfiles]
 "~/.config/mise/conf.d/lima.toml" = "mise/lima.toml"
 "~/.ssh/config/lima" = { block = 'Include ~/.lima/*/ssh.config' }
+"~/.zshrc/lima" = { block = """
+ssh_agent_workspace() {
+  LIMA_SHELLENV_BLOCK='*' \
+  LIMA_SHELLENV_ALLOW='ANTHROPIC_API_KEY,GEMINI_API_KEY,OPENAI_API_KEY' \
+  limactl shell --preserve-env agent_workspace
+}
+""" }
