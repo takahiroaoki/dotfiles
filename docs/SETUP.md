@@ -1,5 +1,7 @@
 # Setup
 
+Notes: These setup prosedures are done automatically in the `agent_workspace` VM.
+
 1. Install git, curl if not installed yet.
    ```
    # Mac for example
@@ -7,7 +9,7 @@
    ```
 2. Execute `git clone`.
    ```
-   $ cd && git clone https://github.com/takahiroaoki/dotfiles.git
+   $ cd && git clone --depth 1 https://github.com/takahiroaoki/dotfiles.git
    ```
 3. Use the setup script as bootstrap.
    ```
@@ -23,4 +25,4 @@
    NOTES:
    - When using `agent_workspace` in `lima` VM on Mac, the variables are provided via `ssh_agent_workspace` function defined in `~/.zshrc`.
    - When using `codespaces`, the variables can be set via GitHub's "Codespace user secrets".
-5. execute `source ~/.zshrc` on Mac or `source ~/.bashrc` on Linux etc.
+5. Execute `source ~/.zshrc` on Mac or `source ~/.bashrc` on Linux etc.
