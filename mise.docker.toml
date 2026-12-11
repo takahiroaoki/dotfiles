@@ -1,4 +1,4 @@
 # Note: docker needs lima
 [dotfiles]
 "~/.config/mise/conf.d/docker.toml" = "mise/docker.toml"
-"~/.colima/default/colima.yaml" = "~/dotfiles/docker/colima.yaml"
+"~/.colima/default/colima.yaml" = "docker/colima.yaml"
