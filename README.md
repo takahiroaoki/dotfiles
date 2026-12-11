@@ -58,6 +58,7 @@ When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
    $ echo 'export ANTHROPIC_API_KEY=YOUR_API_KEY' >> ~/.zshrc
    $ echo 'export OPENAI_API_KEY=YOUR_API_KEY' >> ~/.zshrc
    ```
+5. `source ~/.zshrc` on Mac or `source ~/.bashrc` on Linux etc.
 
 ## Maintenance
 
