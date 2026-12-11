@@ -4,17 +4,17 @@
     "anthropic": {
       "settings": {
         "apiKey": "{env:ANTHROPIC_API_KEY}",
-      }
+      },
     },
     "google": {
       "settings": {
         "apiKey": "{env:GEMINI_API_KEY}",
-      }
+      },
     },
     "openai": {
       "settings": {
         "apiKey": "{env:OPENAI_API_KEY}",
-      }
+      },
     },
   },
   "default_agent": "chief",
@@ -22,87 +22,77 @@
     {
       "action": "read",
       "resource": "*",
-      "effect": "allow"
+      "effect": "allow",
     },
     {
       "action": "glob",
       "resource": "*",
-      "effect": "allow"
+      "effect": "allow",
     },
     {
       "action": "grep",
       "resource": "*",
-      "effect": "allow"
+      "effect": "allow",
     },
     {
       "action": "edit",
       "resource": "*",
-      "effect": "deny"
+      "effect": "deny",
     },
     {
       "action": "shell",
       "resource": "*",
-      "effect": "deny"
+      "effect": "deny",
     },
     {
       "action": "subagent",
       "resource": "*",
-      "effect": "deny"
+      "effect": "deny",
     },
     {
       "action": "skill",
       "resource": "*",
-      "effect": "allow"
+      "effect": "allow",
     },
     {
       "action": "skill",
       "resource": "report",
-      "effect": "deny"
+      "effect": "deny",
     },
     {
       "action": "skill",
       "resource": "browser",
-      "effect": "deny"
+      "effect": "deny",
     },
     {
       "action": "question",
       "resource": "*",
-      "effect": "deny"
+      "effect": "deny",
     },
     {
       "action": "webfetch",
       "resource": "*",
-      "effect": "deny"
+      "effect": "deny",
     },
     {
       "action": "websearch",
       "resource": "*",
-      "effect": "deny"
+      "effect": "deny",
     },
     {
       "action": "generate_image",
       "resource": "*",
-      "effect": "deny"
+      "effect": "deny",
     },
     {
       "action": "external_directory",
       "resource": "*",
-      "effect": "deny"
-    },
-    {
-      "action": "external_directory",
-      "resource": "~/workspace/*",
-      "effect": "allow"
-    },
-    {
-      "action": "external_directory",
-      "resource": "~/dotfiles/*",
-      "effect": "allow"
+      "effect": "allow",
     },
     {
       "action": "execute",
       "resource": "*",
-      "effect": "deny"
+      "effect": "deny",
     },
   ],
   "watcher": {
@@ -111,7 +101,7 @@
       ".git/**",
       "node_modules/**",
       "dist/**",
-      "build/**"
-    ]
-  }
+      "build/**",
+    ],
+  },
 }
