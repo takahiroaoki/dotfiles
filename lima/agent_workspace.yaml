@@ -18,5 +18,23 @@ mounts:
     mountPoint: "/home/agent/refs"
     writable: false
 
+provision:
+  - mode: system
+    script: |
+      #!/bin/bash
+      set -eux -o pipefail
+      if ! command -v docker >/dev/null 2>&1; then
+        curl -fsSL https://get.docker.com | sh
+        usermod -aG docker agent
+      fi
+  - mode: user
+    script: |
+      #!/bin/bash
+      set -eux -o pipefail
+      if [ ! -d "$HOME/dotfiles" ]; then
+        cd && git clone --depth 1 https://github.com/takahiroaoki/dotfiles.git
+      fi
+      sh ./dotfiles/scripts/setup agent_workspace
+
 portForwards:
   - ignore: true

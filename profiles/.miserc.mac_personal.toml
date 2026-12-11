@@ -12,7 +12,6 @@ env = [
   "slack",
   "obsidian",
   "nordvpn",
-  "opencode",
   "macos",
   "macos.personal",
 ]

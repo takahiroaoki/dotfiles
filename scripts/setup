@@ -9,12 +9,15 @@ script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 repo_dir=$(CDPATH= cd -- "$script_dir/.." && pwd)
 cd "$repo_dir"
 
-if [ -z "$1" ]; then
-  rm -f .miserc.local.toml
-else
+rm -f .miserc.local.toml
+if [ -n "$1" ]; then
   ln -s profiles/.miserc.$1.toml .miserc.local.toml
 fi
 
-curl -fsSL https://mise.run | sh
+if ! command -v mise >/dev/null 2>&1; then
+  echo "mise is not installed yet"
+  curl -fsSL https://mise.run | sh
+fi
+
 ~/.local/bin/mise trust
-~/.local/bin/mise bootstrap
+~/.local/bin/mise bootstrap -y
