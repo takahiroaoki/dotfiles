@@ -20,7 +20,7 @@
    $ echo 'export ANTHROPIC_API_KEY=YOUR_API_KEY' >> ~/.zshrc
    $ echo 'export OPENAI_API_KEY=YOUR_API_KEY' >> ~/.zshrc
    ```
-   NOTE:
+   NOTES:
    - When using `agent_workspace` in `lima` VM on Mac, the variables are provided via `ssh_agent_workspace` function defined in `~/.zshrc`.
    - When using `codespaces`, the variables can be set via GitHub's "Codespace user secrets".
 5. execute `source ~/.zshrc` on Mac or `source ~/.bashrc` on Linux etc.

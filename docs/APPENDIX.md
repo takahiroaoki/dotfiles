@@ -15,6 +15,9 @@ $ limactl list
 # Stop the VM
 $ limactl stop agent_workspace
 
+# Delete the VM
+$ limactl delete agent_workspace
+
 # SSH to the VM
 $ limactl shell agent_workspace
 
