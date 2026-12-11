@@ -1,2 +1,3 @@
 [dotfiles]
 "~/.config/mise/conf.d/lima.toml" = "mise/lima.toml"
+"~/.ssh/config/lima" = { block = 'Include ~/.lima/*/ssh.config' }
