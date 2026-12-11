@@ -1,0 +1,17 @@
+base:
+  - template:_images/ubuntu-26.04
+
+cpus: 4
+memory: "8GiB"
+disk: "50GiB"
+
+mounts:
+  - location: "~/dotfiles"
+    writable: true
+  - location: "~/workspace"
+    writable: true
+  - location: "~/refs"
+    writable: false
+
+portForwards:
+  - ignore: true
