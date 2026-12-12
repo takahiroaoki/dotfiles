@@ -4,6 +4,3 @@
 [include]
 path = ~/.gitconfig_shared
 """ }
-
-# mise tasks
-"~/.config/mise/conf.d/git.toml" = "mise/git.toml"
