@@ -19,11 +19,11 @@ Note: This repository must be cloned as `~/dotfiles` because of `./agent` settin
 
 ## Options
 
-| environment       | packages / tools / settings                                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Apple Silicon Mac | `chrome`, `docker`, `git`, `go`, `java`, `lima`, `macos`, `macos.*`, `node`, `nordvpn`, `obsidian`, `opencode`, `python`, `rust`, `slack`, `vscode` |
-| Ubuntu VM         | `claudecode`, `git`, `go`, `java`, `lima`, `node`, `opencode`, `python`, `rust`                                                                     |
-| GitHub Codespaces | `git`, `go`, `java`, `node`, `opencode`, `python`, `rust`                                                                                           |
+| environment       | packages / tools / settings                                                                                                                                       |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Apple Silicon Mac | `chrome`, `claudecode`, `docker`, `git`, `go`, `java`, `lima`, `macos`, `macos.*`, `node`, `nordvpn`, `obsidian`, `opencode`, `python`, `rust`, `slack`, `vscode` |
+| Ubuntu VM         | `claudecode`, `git`, `go`, `java`, `lima`, `node`, `opencode`, `python`, `rust`                                                                                   |
+| GitHub Codespaces | `git`, `go`, `java`, `node`, `opencode`, `python`, `rust`                                                                                                         |
 
 **Be careful not to use agents like `opencode` or `claudecode` in critical environments because they are optimized to work in isolated environments.**
 
