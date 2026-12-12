@@ -1,0 +1,35 @@
+#!/bin/sh
+
+set -eu
+
+script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+repo_dir=$(CDPATH= cd -- "$script_dir/.." && pwd)
+agents_dir="$repo_dir/agent/agents"
+
+build_target() {
+  target_dir="$agents_dir/$1"
+  dist="$target_dir/dist"
+  tmp_dist=$(mktemp -d "$target_dir/.dist.XXXXXX")
+  trap 'rm -rf "$tmp_dist"' EXIT HUP INT TERM
+
+  for body in "$agents_dir"/*.body.md; do
+    name=${body##*/}
+    name=${name%.body.md}
+    frontmatter="$target_dir/$name.frontmatter.yaml"
+    output="$tmp_dist/$name.md"
+
+    if [ -f "$frontmatter" ]; then
+      cat "$frontmatter" "$body" > "$output"
+      echo "Generated $1: $output"
+    else
+      echo "Skip $1/$name: missing $frontmatter"
+    fi
+  done
+
+  rm -rf "$dist"
+  mv "$tmp_dist" "$dist"
+  trap - EXIT HUP INT TERM
+}
+
+build_target opencode
+build_target claudecode
