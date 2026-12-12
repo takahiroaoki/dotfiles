@@ -10,13 +10,8 @@ user:
   home: "/home/agent"
   shell: "/bin/bash"
 
-mounts:
-  - location: "~/workspace"
-    mountPoint: "/home/agent/workspace"
-    writable: true
-  - location: "~/refs"
-    mountPoint: "/home/agent/refs"
-    writable: false
+# mounts can be the cause of delay in projects that use node_modules for example.
+mounts: []
 
 provision:
   - mode: system
