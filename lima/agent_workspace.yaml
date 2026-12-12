@@ -1,5 +1,14 @@
+minimumLimaVersion: 2.0.0
+
 base:
   - template:_images/ubuntu-26.04
+
+# $ limactl start path/to/this.yaml --param XXX=XXX --param YYY=YYY
+param:
+  # The profile, agent_workspace_${profile}, to use in the VM
+  # personal | work
+  # Default: work
+  profile: "work"
 
 cpus: 4
 memory: "8GiB"
@@ -29,7 +38,7 @@ provision:
       if [ ! -d "$HOME/dotfiles" ]; then
         cd && git clone --depth 1 https://github.com/takahiroaoki/dotfiles.git
       fi
-      sh ./dotfiles/scripts/setup agent_workspace
+      sh ./dotfiles/scripts/setup agent_workspace_{{.Param.profile}}
 
 portForwards:
   - ignore: true

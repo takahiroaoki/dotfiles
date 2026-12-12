@@ -31,12 +31,13 @@ Note: This repository must be cloned as `~/dotfiles` because of `./agent` settin
 
 Available packaged profiles are listed in `./profiles`.
 
-| profile           | usage                                                              |
-| ----------------- | ------------------------------------------------------------------ |
-| `mac_personal`    | Apple Silicon Mac for my personal use                              |
-| `mac_work`        | Apple Silicon Mac for my work                                      |
-| `agent_workspace` | Ubuntu VM for agent (`docker` is installed in the VM by provision) |
-| `codespaces`      | GitHub Codespaces                                                  |
+| profile                    | usage                                                                                  |
+| -------------------------- | -------------------------------------------------------------------------------------- |
+| `mac_personal`             | Apple Silicon Mac for my personal use                                                  |
+| `mac_work`                 | Apple Silicon Mac for my work                                                          |
+| `agent_workspace_personal` | Ubuntu VM for agent for my personal use (`docker` is installed in the VM by provision) |
+| `agent_workspace_work`     | Ubuntu VM for agent for my work (`docker` is installed in the VM by provision)         |
+| `codespaces`               | GitHub Codespaces                                                                      |
 
 When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
 
