@@ -2,7 +2,7 @@
 "~/.gitconfig_shared" = "git/gitconfig_shared"
 "~/.gitconfig/git" = { block = """
 [include]
-    path = ~/.gitconfig_shared
+path = ~/.gitconfig_shared
 """ }
 
 # mise tasks

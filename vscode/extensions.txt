@@ -1,3 +1,4 @@
+charliermarsh.ruff@2026.100.0
 esbenp.prettier-vscode@12.4.0
 github.vscode-github-actions@0.32.3
 github.vscode-pull-request-github@0.180.0
@@ -10,3 +11,5 @@ ms-vscode-remote.remote-ssh@0.128.0
 ms-vscode-remote.remote-ssh-edit@0.87.0
 ms-vscode.remote-explorer@0.5.0
 ms-vscode.vscode-typescript-next@6.0.20260416
+redhat.java@1.59.0
+rust-lang.rust-analyzer@0.3.3146
