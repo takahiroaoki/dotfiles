@@ -1,0 +1,15 @@
+[bootstrap.hooks.pre-dotfiles]
+run = "sh ./scripts/build_agents"
+
+[dotfiles]
+# mise
+"~/.config/mise/conf.d/claudecode.toml" = "mise/claudecode.toml"
+
+# claudecode
+"~/.claude/agents" = "agent/agents/claudecode/dist"
+"~/.claude/commands" = "agent/commands"
+"~/.claude/logs" = "agent/logs"
+"~/.claude/skills" = "agent/skills"
+"~/.claude/settings.json" = "agent/claudecode.json"
+"~/.claude/CLAUDE.md" = "agent/CLAUDE.md"
+"~/.claude/AGENTS.md" = "agent/AGENTS.md"

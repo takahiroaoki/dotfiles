@@ -8,6 +8,7 @@
 
 `~/dotfiles/agent/`
 - `opencode.jsonc`: opencodeの設定ファイル
+- `claudecode.json`: claudecodeの設定ファイル
 - `AGENTS.md`: 全エージェントの役割定義
 - `agents/*.body.md`: 各エージェントの役割定義
 - `agents/*/*.frontmatter.yaml`: 各エージェントのメタデータ

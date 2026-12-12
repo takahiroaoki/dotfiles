@@ -86,11 +86,11 @@ $ ssh_agent_workspace
 
 You can also ssh to the VM by `Remote - SSH`, a VSCode extension.
 
-### OpenCode
+### Agents (OpenCode / Claude Code)
 
 ```
 # After update prompts or frontmatters
-$ sh ./scripts/sync_opencode
+$ sh ./scripts/build_agents
 ```
 
 ```
