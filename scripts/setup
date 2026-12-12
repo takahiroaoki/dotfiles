@@ -23,5 +23,5 @@ fi
 ~/.local/bin/mise bootstrap -y
 
 if [ "${CODESPACES:-}" != "true" ]; then
-  mkdir -p ~/{workspace,refs}
+  mkdir -p ~/workspace ~/refs
 fi
