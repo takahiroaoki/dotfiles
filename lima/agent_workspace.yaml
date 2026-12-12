@@ -6,7 +6,7 @@ base:
 # $ limactl start path/to/this.yaml --param XXX=XXX --param YYY=YYY
 param:
   # The profile, agent_workspace_${profile}, to use in the VM
-  # personal | work
+  # Options: personal | work
   # Default: work
   profile: "work"
 
