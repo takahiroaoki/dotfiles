@@ -14,6 +14,25 @@ $ mise upgrade --vulnerable
 
 ## Each tools
 
+### GitHub
+
+Use [Fine-grained PAT](https://github.com/settings/personal-access-tokens) in `agent_workspace_*`.
+
+```
+# Login with your PAT
+$ gh auth login --with-token "github_pat_xxxxxxxxxxxx"
+
+# Use gh for git commands
+$ gh auth setup-git
+
+# Check the status
+$ gh auth status
+
+# Set your agent as an author
+$ git config --global user.name "xxxxx"
+$ git config --global user.email "xxxxx@users.noreply.github.com"
+```
+
 ### VSCode
 
 ```
@@ -72,4 +91,8 @@ You can also ssh to the VM by `Remote - SSH`, a VSCode extension.
 ```
 # After update prompts or frontmatters
 $ sh ./scripts/sync_opencode
+```
+
+```
+
 ```
