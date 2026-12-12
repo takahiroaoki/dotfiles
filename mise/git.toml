@@ -1,4 +1,0 @@
-[tasks.new_branch]
-description = "Create and switch to a git branch named YYYYMMDD-HHmmss"
-dir = "{{ cwd }}"
-run = 'git switch -c "$(date +%Y%m%d-%H%M%S)"'
