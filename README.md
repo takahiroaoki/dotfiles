@@ -15,10 +15,7 @@ These settings above are mainly managed through `mise`.
 - git
 - curl
 
-## Prerequisites
-
-- This repository must be cloned as `~/dotfiles` because of `./agent` settings if you use agents.
-- Other repositories for work must be cloned in `~/workspace`, and ones for reference in `~/refs` because of `./lima/agent_workspace` settings.
+Note: This repository must be cloned as `~/dotfiles` because of `./agent` settings if you use agents.
 
 ## Options
 
