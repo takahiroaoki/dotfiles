@@ -43,7 +43,8 @@ $ colima stop
 
 ```
 # Create a VM for the first time
-$ limactl start ./lima/agent_workspace.yaml
+$ limactl start ./lima/agent_workspace.yaml --param profile=personal
+$ limactl start ./lima/agent_workspace.yaml --param profile=work
 
 # Start the existing VM
 $ limactl start agent_workspace

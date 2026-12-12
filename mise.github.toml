@@ -1,0 +1,2 @@
+[dotfiles]
+"~/.config/mise/conf.d/github.toml" = "mise/github.toml"
