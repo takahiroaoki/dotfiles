@@ -68,12 +68,15 @@
 
 ```markdown
 ## Blocker
+
 - [項目 / 根拠 / 利用者・業務への影響 / 必要な判断・対応]
 
 ## Suggestion
+
 - [改善案 / 根拠 / 期待効果 / 優先度]
 
 ## Summary
+
 - ティア: Critical / Standard / Lightweight
 - 対象ユーザー・主要タスク・画面:
 - 適用範囲／N/Aと理由:
