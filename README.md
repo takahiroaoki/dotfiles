@@ -1,7 +1,5 @@
 # dotfiles
 
-dotfiles for my own.
-
 This project includes the following procedures.
 
 - Installing GUI tools like `Chrome`, `VSCode`, `Slack`, etc.
@@ -19,25 +17,46 @@ Note: This repository must be cloned as `~/dotfiles` because of `./agent` settin
 
 ## Options
 
-| environment       | packages / tools / settings                                                                                                                                       |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Apple Silicon Mac | `chrome`, `claudecode`, `docker`, `git`, `go`, `java`, `lima`, `macos`, `macos.*`, `node`, `nordvpn`, `obsidian`, `opencode`, `python`, `rust`, `slack`, `vscode` |
-| Ubuntu VM         | `claudecode`, `git`, `go`, `java`, `lima`, `node`, `opencode`, `python`, `rust`                                                                                   |
-| GitHub Codespaces | `claudecode`, `git`, `go`, `java`, `node`, `opencode`, `python`, `rust`                                                                                           |
+Available options in each environment are listed on the following table.
 
-**Be careful not to use agents like `opencode` or `claudecode` in critical environments because they are optimized to work in isolated environments.**
+"Option" means packages, tools or settings it here.
+
+For details, refer to the files like `mise.${option}.toml`, `mise/${option}.toml`, `${option}/*` and so on.
+
+**Be careful not to use agents like `opencode` or `claudecode` in critical environments because their permissions are optimized to work in isolated environments.**
+
+| options            | Apple Silicon Mac | Ubuntu VM | GitHub Codespaces |
+| ------------------ | ----------------- | --------- | ----------------- |
+| `chrome`           | ⚪︎                |           |                   |
+| `claudecode`       | ⚪︎                | ⚪︎        | ⚪︎                |
+| `docker`           | ⚪︎                |           |                   |
+| `git`              | ⚪︎                | ⚪︎        | ⚪︎                |
+| `github`           | ⚪︎                | ⚪︎        | ⚪︎                |
+| `go`               | ⚪︎                | ⚪︎        | ⚪︎                |
+| `infra`            | ⚪︎                | ⚪︎        | ⚪︎                |
+| `java`             | ⚪︎                | ⚪︎        | ⚪︎                |
+| `lima`             | ⚪︎                | ⚪︎        |                   |
+| `macos`, `macos.*` | ⚪︎                |           |                   |
+| `node`             | ⚪︎                | ⚪︎        | ⚪︎                |
+| `nordvpn`          | ⚪︎                |           |                   |
+| `obsidian`         | ⚪︎                |           |                   |
+| `opencode`         | ⚪︎                | ⚪︎        | ⚪︎                |
+| `python`           | ⚪︎                | ⚪︎        | ⚪︎                |
+| `rust`             | ⚪︎                | ⚪︎        | ⚪︎                |
+| `slack`            | ⚪︎                |           |                   |
+| `vscode`           | ⚪︎                |           |                   |
 
 ## Profiles
 
 Available packaged profiles are listed in `./profiles`.
 
-| profile                    | usage                                                                                  |
-| -------------------------- | -------------------------------------------------------------------------------------- |
-| `mac_personal`             | Apple Silicon Mac for my personal use                                                  |
-| `mac_work`                 | Apple Silicon Mac for my work                                                          |
-| `agent_workspace_personal` | Ubuntu VM for agent for my personal use (`docker` is installed in the VM by provision) |
-| `agent_workspace_work`     | Ubuntu VM for agent for my work (`docker` is installed in the VM by provision)         |
-| `codespaces`               | GitHub Codespaces                                                                      |
+| profile                    | usage                                                                               |
+| -------------------------- | ----------------------------------------------------------------------------------- |
+| `mac_personal`             | Apple Silicon Mac for personal use                                                  |
+| `mac_work`                 | Apple Silicon Mac for work                                                          |
+| `agent_workspace_personal` | Ubuntu VM for agent for personal use (`docker` is installed in the VM by provision) |
+| `agent_workspace_work`     | Ubuntu VM for agent for work (`docker` is installed in the VM by provision)         |
+| `codespaces`               | GitHub Codespaces                                                                   |
 
 When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
 
