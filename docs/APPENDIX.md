@@ -93,6 +93,11 @@ You can also ssh to the VM by `Remote - SSH`, a VSCode extension.
 $ sh ./scripts/build_agents
 ```
 
-```
+### Node
 
+When enabling `node`, this command can be used.
+
+```
+# Same as `npx prettier --write .`
+$ mise run prettier
 ```

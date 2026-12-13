@@ -1,2 +1,7 @@
 [tools]
 node = "26.13.1"
+
+[tasks.prettier]
+description = "Apply prettier to all files under the working directory."
+dir = "{{ cwd }}"
+run = "npx prettier --write ."
