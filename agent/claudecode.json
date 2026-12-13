@@ -14,10 +14,7 @@
       "Bash",
       "Agent"
     ],
-    "deny": [
-      "Skill(report)",
-      "Skill(browser)"
-    ],
+    "deny": ["Skill(report)", "Skill(browser)"],
     "defaultMode": "default"
   },
   "agent": "chief",

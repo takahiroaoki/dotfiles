@@ -39,21 +39,35 @@ description: 新規システム設計、大きな機能追加前の構成検討�
 
 ```markdown
 # Architecture Decision
+
 ## Context and goals
+
 - 目的、スコープ、前提、制約、成功指標
 - Non-goals と対象外の理由
+
 ## Requirements and -ilities
+
 - 必須特性（優先順位、測定方法）／対象外
+
 ## Boundaries and data flow
+
 - コンポーネント、責務、所有権、SoR・派生データ、通信、整合性、冪等性
+
 ## Options and trade-offs
+
 | 案 | 利点 | コスト・リスク | 適用条件 |
+
 ## Decision (ADR)
+
 - 採用案、Why、却下理由、再検討条件
+
 ## Fitness and operations
+
 - 適合度関数、テスト、監視、障害時の挙動、移行計画
 - 依存先ごとの SLA・Criticality・縮退契約、セキュリティ／PII／最小権限、RTO/RPO・ロールバック互換性
+
 ## Assumptions, open questions, and approval
+
 - 明示した仮定、未決事項、残余リスク、合意者、合意待ちならその旨
 ```
 

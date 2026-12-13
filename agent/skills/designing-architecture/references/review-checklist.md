@@ -85,11 +85,17 @@
 
 ```markdown
 ## Architecture Review
+
 ### Blocker
+
 - `設計箇所` — 問題 / 根拠 / 修正案
+
 ### Suggestion
+
 - `設計箇所` — 改善点 / 理由 / 具体案
+
 ### Summary
+
 - Blocker: 件 / Suggestion: 件
 - 未確認事項・前提:
 - 合意待ちか、実装へ進める条件:
