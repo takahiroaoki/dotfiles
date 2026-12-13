@@ -4,7 +4,7 @@ This project includes the following procedures.
 
 - Installing GUI tools like `Chrome`, `VSCode`, `Slack`, etc.
 - Mac OS Settings
-- CLI tool settings like `git`, `mise`, `vscode`, etc.
+- CLI tool settings like `gh`, `lima`, `node`, etc.
 
 These settings above are mainly managed through `mise`.
 
@@ -19,7 +19,7 @@ Note: This repository must be cloned as `~/dotfiles` because of `./agent` settin
 
 Available options in each environment are listed on the following table.
 
-"Option" means packages, tools or settings it here.
+"Option" means packages, tools or settings here.
 
 For details, refer to the files like `mise.${option}.toml`, `mise/${option}.toml`, `${option}/*` and so on.
 
@@ -58,7 +58,7 @@ Available packaged profiles are listed in `./profiles`.
 | `agent_workspace_work`     | Ubuntu VM for agent for work (`docker` is installed in the VM by provision)         |
 | `codespaces`               | GitHub Codespaces                                                                   |
 
-When adding a new profile, make new file, `./profiles/.miserc.${profile}.toml`.
+When adding a new profile, make a new file as `./profiles/.miserc.${profile}.toml`.
 
 ## Documents
 

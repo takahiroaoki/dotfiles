@@ -1,6 +1,6 @@
 # Setup
 
-Notes: These setup prosedures are done automatically in the `agent_workspace_*` VM.
+Notes: These setup prosedures are done automatically in the `agent_workspace_*` VM. If something is wrong in it, re-execute `mise bootstrap` on `~/dotfiles`.
 
 1. Install git, curl if not installed yet.
    ```
@@ -9,7 +9,7 @@ Notes: These setup prosedures are done automatically in the `agent_workspace_*` 
    ```
 2. Execute `git clone`.
    ```
-   $ cd && git clone --depth 1 https://github.com/takahiroaoki/dotfiles.git
+   $ cd && git clone https://github.com/takahiroaoki/dotfiles.git
    ```
 3. Use the setup script as bootstrap.
    ```
