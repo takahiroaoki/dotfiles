@@ -45,6 +45,8 @@ $ mise run upd_exts
 
 ### Docker
 
+For now, the `docker` option needs the `lima` option to be enabled.
+
 Before using docker commands, you have to start VM for the docker environment.
 
 ```
@@ -73,6 +75,9 @@ $ limactl list
 
 # Stop the VM
 $ limactl stop agent_workspace
+
+# This also stops the VM
+$ stop_agent_workspace
 
 # Delete the VM
 $ limactl delete agent_workspace
