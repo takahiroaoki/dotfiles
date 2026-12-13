@@ -33,7 +33,7 @@ For details, refer to the files like `mise.${option}.toml`, `mise/${option}.toml
 | `git`              | ⚪︎                | ⚪︎        | ⚪︎                |
 | `github`           | ⚪︎                | ⚪︎        | ⚪︎                |
 | `go`               | ⚪︎                | ⚪︎        |                   |
-| `infra`            | ⚪︎                | ⚪︎        | ⚪︎                |
+| `infra`            | ⚪︎                | ⚪︎        |                   |
 | `java`             | ⚪︎                | ⚪︎        |                   |
 | `lima`             | ⚪︎                |           |                   |
 | `macos`, `macos.*` | ⚪︎                |           |                   |
