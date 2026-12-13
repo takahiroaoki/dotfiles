@@ -7,4 +7,8 @@ ssh_agent_workspace() {
   LIMA_SHELLENV_ALLOW='ANTHROPIC_API_KEY,GEMINI_API_KEY,OPENAI_API_KEY' \
   limactl shell --preserve-env agent_workspace
 }
+
+stop_agent_workspace() {
+  limactl stop agent_workspace
+}
 """ }
