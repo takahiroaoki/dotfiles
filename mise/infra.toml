@@ -1,0 +1,6 @@
+[tools]
+terraform = "1.17.3"
+gcloud = "594.0.1"
+kubectl = "1.37.3"
+kubectx = "0.11.0"
+helmfile = "1.8.6"
