@@ -4,4 +4,5 @@ docker-cli = "29.10.1"
 docker-compose = "5.8.1"
 
 [tasks.sandbox]
+description = "Run a disposable ubuntu container"
 run = "colima start && docker run --rm -it ubuntu:26.04 /bin/bash"
