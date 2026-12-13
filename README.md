@@ -17,7 +17,7 @@ Note: This repository must be cloned as `~/dotfiles` because of `./agent` settin
 
 ## Options
 
-Available options in each environment are listed on the following table.
+Available (tested) options in each environment are listed on the following table.
 
 "Option" means packages, tools or settings here.
 
@@ -32,17 +32,17 @@ For details, refer to the files like `mise.${option}.toml`, `mise/${option}.toml
 | `docker`           | ⚪︎                |           |                   |
 | `git`              | ⚪︎                | ⚪︎        | ⚪︎                |
 | `github`           | ⚪︎                | ⚪︎        | ⚪︎                |
-| `go`               | ⚪︎                | ⚪︎        | ⚪︎                |
+| `go`               | ⚪︎                | ⚪︎        |                   |
 | `infra`            | ⚪︎                | ⚪︎        | ⚪︎                |
-| `java`             | ⚪︎                | ⚪︎        | ⚪︎                |
-| `lima`             | ⚪︎                | ⚪︎        |                   |
+| `java`             | ⚪︎                | ⚪︎        |                   |
+| `lima`             | ⚪︎                |           |                   |
 | `macos`, `macos.*` | ⚪︎                |           |                   |
-| `node`             | ⚪︎                | ⚪︎        | ⚪︎                |
+| `node`             | ⚪︎                | ⚪︎        |                   |
 | `nordvpn`          | ⚪︎                |           |                   |
 | `obsidian`         | ⚪︎                |           |                   |
 | `opencode`         | ⚪︎                | ⚪︎        | ⚪︎                |
-| `python`           | ⚪︎                | ⚪︎        | ⚪︎                |
-| `rust`             | ⚪︎                | ⚪︎        | ⚪︎                |
+| `python`           | ⚪︎                | ⚪︎        |                   |
+| `rust`             | ⚪︎                | ⚪︎        |                   |
 | `slack`            | ⚪︎                |           |                   |
 | `vscode`           | ⚪︎                |           |                   |
 
