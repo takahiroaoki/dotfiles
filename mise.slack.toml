@@ -1,2 +1,9 @@
 [bootstrap.packages]
 "brew-cask:slack" = "latest"
+
+[dotfiles]
+"~/.zshrc/slack" = { block = """
+open_slack() {
+  open -a "Slack"
+}
+""" }

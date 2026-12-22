@@ -1,2 +1,9 @@
 [bootstrap.packages]
 "brew-cask:obsidian" = "latest"
+
+[dotfiles]
+"~/.zshrc/obsidian" = { block = """
+open_obsidian() {
+  open -a "Obsidian"
+}
+""" }
