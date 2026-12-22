@@ -1,2 +1,9 @@
 [bootstrap.packages]
 "brew-cask:google-chrome" = "latest"
+
+[dotfiles]
+"~/.zshrc/chrome" = { block = """
+open_chrome() {
+  open -a "Google Chrome"
+}
+""" }

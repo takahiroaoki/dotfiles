@@ -1,2 +1,9 @@
 [bootstrap.packages]
 "brew-cask:nordvpn" = "latest"
+
+[dotfiles]
+"~/.zshrc/nordvpn" = { block = """
+open_nordvpn() {
+  open -a "NordVPN"
+}
+""" }

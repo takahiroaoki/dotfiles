@@ -4,6 +4,11 @@
 [dotfiles]
 "~/.local/bin/code" = "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/code"
 "~/Library/Application Support/Code/User/settings.json" = "vscode/settings.json"
+"~/.zshrc/vscode" = { block = """
+open_vscode() {
+  open -a "Visual Studio Code"
+}
+""" }
 
 [hooks]
 postinstall = [
