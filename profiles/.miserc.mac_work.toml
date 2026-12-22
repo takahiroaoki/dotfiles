@@ -3,7 +3,7 @@ env = [
   "go",
   "node",
   "python",
-  "infra",
+  "gcloud",
   "chrome",
   "vscode",
   "macos",

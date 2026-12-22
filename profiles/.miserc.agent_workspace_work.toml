@@ -4,6 +4,6 @@ env = [
   "go",
   "node",
   "python",
-  "infra",
+  "gcloud",
   "claudecode",
 ]
