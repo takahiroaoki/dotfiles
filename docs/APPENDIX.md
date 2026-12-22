@@ -10,6 +10,10 @@ $ mise audit
 
 # Upgrade tools with known vulnerabilities
 $ mise upgrade --vulnerable
+
+# Remove unused tools and settings
+$ mise prune --dry-run
+$ mise prune
 ```
 
 ## Each tools

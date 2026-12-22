@@ -2,3 +2,8 @@
 [dotfiles]
 "~/.config/mise/conf.d/docker.toml" = "mise/docker.toml"
 "~/.colima/default/colima.yaml" = "docker/colima.yaml"
+"~/.zshrc/docker" = { block = """
+run_disposable_container() {
+  colima start && docker run --rm -it ubuntu:26.04 /bin/bash
+}
+""" }
