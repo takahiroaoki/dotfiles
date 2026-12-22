@@ -30,10 +30,10 @@ For details, refer to the files like `mise.${option}.toml`, `mise/${option}.toml
 | `chrome`           | ⚪︎                |           |                   |
 | `claudecode`       | ⚪︎                | ⚪︎        | ⚪︎                |
 | `docker`           | ⚪︎                |           |                   |
+| `gcloud`           | ⚪︎                | ⚪︎        |                   |
 | `git`              | ⚪︎                | ⚪︎        | ⚪︎                |
 | `github`           | ⚪︎                | ⚪︎        | ⚪︎                |
 | `go`               | ⚪︎                | ⚪︎        |                   |
-| `infra`            | ⚪︎                | ⚪︎        |                   |
 | `java`             | ⚪︎                | ⚪︎        |                   |
 | `lima`             | ⚪︎                |           |                   |
 | `macos`, `macos.*` | ⚪︎                |           |                   |
