@@ -1,8 +1,7 @@
 ---
 description: ユーザーの意図を正確に汲み取り、価値を届けるための責任者。
 mode: primary
-# model: google/gemini-4-neon
-model: google/gemini-4-hydrogen
+model: google/gemini-helium#high
 permissions:
   - action: question
     resource: "*"
