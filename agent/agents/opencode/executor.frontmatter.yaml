@@ -1,8 +1,7 @@
 ---
 description: 各種タスクの遂行を正確かつ安全に行うエージェント。
 mode: subagent
-# model: anthropic/claude-opus-5-5
-model: anthropic/claude-sonnet-5-5
+model: anthropic/claude-sonnet-5-6#medium
 permissions:
   - action: edit
     resource: "*"
