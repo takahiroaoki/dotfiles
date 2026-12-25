@@ -34,7 +34,6 @@ For details, refer to the files like `mise.${option}.toml`, `mise/${option}.toml
 | `git`              | ⚪︎                | ⚪︎        | ⚪︎                |
 | `github`           | ⚪︎                | ⚪︎        | ⚪︎                |
 | `go`               | ⚪︎                | ⚪︎        |                   |
-| `java`             | ⚪︎                | ⚪︎        |                   |
 | `lima`             | ⚪︎                |           |                   |
 | `macos`, `macos.*` | ⚪︎                |           |                   |
 | `node`             | ⚪︎                | ⚪︎        |                   |
@@ -42,7 +41,6 @@ For details, refer to the files like `mise.${option}.toml`, `mise/${option}.toml
 | `obsidian`         | ⚪︎                |           |                   |
 | `opencode`         | ⚪︎                | ⚪︎        | ⚪︎                |
 | `python`           | ⚪︎                | ⚪︎        |                   |
-| `rust`             | ⚪︎                | ⚪︎        |                   |
 | `slack`            | ⚪︎                |           |                   |
 | `vscode`           | ⚪︎                |           |                   |
 
